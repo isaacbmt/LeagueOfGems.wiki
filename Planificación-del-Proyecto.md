@@ -206,5 +206,5 @@ _Tareas:_
 Programar el hardware para utilizarlo en el juego.
 
 Mover y seleccionar con el cursor utilizando el joystick.
-
-### Asignación de tareas a cada miembro del equipo
+#
+## Asignación de tareas a cada miembro del equipo
