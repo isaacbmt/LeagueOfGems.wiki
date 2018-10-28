@@ -69,7 +69,7 @@ Lista de features e historias de usuario identificados de la especificación
 * Criticalidad: Baja.
 ***
 #
-### Distribución de historias de usuario por criticalidad
+## Distribución de historias de usuario por criticalidad
 
 **Descomposición de cada user story en tareas**
 1. Como programador quiero definir 5 pantallas distintas con una 1 gema como objetivo principal.
