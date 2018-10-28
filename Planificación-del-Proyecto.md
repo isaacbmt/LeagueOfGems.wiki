@@ -1,7 +1,22 @@
-Planificación del Proyecto:
+# Planificación del Proyecto:
 Lista de features e historias de usuario identificados de la especificación
-
-Lista de Features:
+#Lista de historias de usuario:
+1. Como programador quiero definir 5 pantallas distintas con una 1 gema como objetivo principal.
+2. Como usuario quiero utilizar 15 soldados para cada pantalla. 
+3. Como programador quiero utilizar los algoritmos : PRIM, KRUSKAL, DIJKSTRA y PATHFINDING para el movimiento de los soldados.
+4. Como usuario quiero que los soldados ataquen y usen poderes.
+5. Como programador quiero tener enemigos que defienden las gemas.
+6. Como usuario quiero elegir entre tres tipos de dificultad.
+7. Como programador quiero que los enemigos tengan barra de stamina.
+8. Como programador quiero que los enemigos evolucionen al avanzar de pantalla.
+9. Como usuario quiero seleccionar los poderes en una barra de ataque.
+10. Como usuario quiero que al avanzar de pantalla se desbloquee un ataque.
+11. Como programador quiero que los soldados tengan barra de stamina.
+12. Como programador quiero que se regeneren los soldados al avanzar de partida.
+13. Como programador quiero mostrar el movimiento de los soldados y el algoritmo utilizado.
+14. Como programador quiero utilizar un joystick para jugar.
+#
+## Lista de Features:
 ***
 1. Crear 5 pantallas distintas con una gema cada una.
 * Utilizada por: Sistema.
