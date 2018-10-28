@@ -3,7 +3,8 @@
 ### Profesor:
 Isaac Ramirez
 ### Estudiante - carnet:
-Luis Carlos Mora Fonseca - 2017197955 ponganse en orden de apellido
+Luis Carlos Mora Fonseca - 2017197955 
+
 Sebastián Alba Vives  -  2017097108
 
 ### Grupo:
