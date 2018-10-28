@@ -70,8 +70,7 @@ Lista de features e historias de usuario identificados de la especificación
 ***
 #
 ## Distribución de historias de usuario por criticalidad
-Aquí poner una imagen de la distribución
-
+https://github.com/black123fut/LeagueOfGems/issues/2#issue-374799210
 ## Descomposición de cada user story en tareas
 1. Como programador quiero definir 5 pantallas distintas con una 1 gema como objetivo principal.
 
