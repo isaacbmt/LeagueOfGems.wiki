@@ -4,6 +4,8 @@
 Isaac Ramirez
 ### Estudiante - carnet:
 Luis Carlos Mora Fonseca - 2017197955 ponganse en orden de apellido
+Sebastián Alba Vives  -  2017097108
+
 ### Grupo:
 2
 ### Entrega:
