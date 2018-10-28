@@ -1,6 +1,6 @@
 # Planificación del Proyecto:
 Lista de features e historias de usuario identificados de la especificación
-#Lista de historias de usuario:
+
 1. Como programador quiero definir 5 pantallas distintas con una 1 gema como objetivo principal.
 2. Como usuario quiero utilizar 15 soldados para cada pantalla. 
 3. Como programador quiero utilizar los algoritmos : PRIM, KRUSKAL, DIJKSTRA y PATHFINDING para el movimiento de los soldados.
