@@ -1,4 +1,4 @@
-# Planificación del Proyecto:
+# Planificación y Administración del Proyecto:
 Lista de features e historias de usuario identificados de la especificación
 
 1. Como programador quiero definir 5 pantallas distintas con una 1 gema como objetivo principal.
@@ -68,3 +68,143 @@ Lista de features e historias de usuario identificados de la especificación
 * Frecuencia: Poco usada.
 * Criticalidad: Baja.
 ***
+#
+### Distribución de historias de usuario por criticalidad
+
+**Descomposición de cada user story en tareas**
+1. Como programador quiero definir 5 pantallas distintas con una 1 gema como objetivo principal.
+
+_Tareas:_
+
+Crear 5 pantallas diferentes.
+
+Establecer obstáculos (arbustos, bloques, árboles, etc) en el mapa.
+
+Definir la ubicación de cada gema en las distintas pantallas.
+
+2. Como usuario quiero utilizar 15 soldados para cada pantalla. 
+
+_Tareas:_
+
+Establecer 15 soldados que utilizará el usuario.
+
+Asignarles una posición en la pantalla de juego.
+
+Definir un comportamiento diferente para cada soldado.
+
+3. Como programador quiero utilizar los algoritmos : PRIM, KRUSKAL, DIJKSTRA y PATHFINDING para el movimiento de los soldados.
+
+_Tareas:_
+
+Desarrollar los algoritmos PRIM, KRUSKAL, DIJKSTRA y PATHFINDING.
+
+Implementar los algoritmos en el movimiento de los soldados en cada una de las pantallas en su respectivo orden.
+
+Establecer el algoritmo al encontrar la gema en cada pantalla para la siguiente partida.
+
+4. Como usuario quiero que los soldados ataquen y usen poderes.
+
+_Tareas:_
+
+Definir el modo de ataque básico de cada soldado.
+
+Definir los poderes que van a tener los soldados.
+
+Seleccionar el poder y que los soldados lo utilicen.
+
+5. Como programador quiero tener enemigos que defienden las gemas.
+
+_Tareas:_
+
+Establecer la posición o el patrullaje de los enemigos.
+
+Definir el modo de ataque de cada enemigo.
+
+Establecer una cantidad básica de enemigos.
+
+6. Como usuario quiero elegir entre tres tipos de dificultad.
+
+_Tareas:_
+
+Permitir al usuario escoger el nivel antes de comenzar el juego.
+
+Definir un nivel Fácil que tenga 5 enemigos de más.
+
+Definir un nivel Medio que tenga 10 enemigos de más.
+
+Definir un nivel Difícil que tenga 20 enemigos de más.
+
+7. Como programador quiero que los enemigos tengan barra de stamina.
+
+_Tareas:_
+
+Establecer una barra de stamina para cada uno de los enemigos.
+
+Hacer que se muestre la barra de stamina encima de cada enemigo.
+
+Hacer que se baje al recibir daño por parte de los soldados.
+
+8. Como programador quiero que los enemigos evolucionen al avanzar de pantalla.
+
+_Tareas:_
+
+Diseñar rasgos para cada uno de los enemigos.
+
+Desarrollar un algoritmo genético para los rasgos de los enemigos.
+
+Mostrar el cambio de los enemigos al avanzar de pantalla.
+
+9. Como usuario quiero seleccionar los poderes en una barra de ataque.
+_Tareas:_
+
+Definir diferentes poderes de ataque para los soldados.
+
+Permitirle al usuario poder elegir entre esos ataques.
+
+10. Como usuario quiero que al avanzar de pantalla se desbloquee un ataque.
+
+_Tareas:_
+
+Hacer que el usuario al avanzar de pantalla se le desbloqueen ataques.
+
+Establecer dos ataques desbloqueados al iniciar el juego.
+
+11. Como programador quiero que los soldados tengan barra de stamina.
+
+_Tareas:_
+
+Establecer una barra de stamina para cada uno de los soldados.
+
+Hacer que se muestre la barra de stamina encima de cada soldado.
+
+Hacer que se baje al recibir daño por parte de los enemigos.
+
+12. Como programador quiero que se regeneren los soldados al avanzar de partida.
+
+_Tareas:_
+
+Hacer que los soldados se vuelvan a generar a 15 soldados después de cada partida.
+
+13. Como programador quiero mostrar el movimiento de los soldados y el algoritmo utilizado.
+
+_Tareas:_
+
+Crear una minipantalla en la esquina inferior derecha.
+
+Mostrar en esa minipantalla el camino que van dejando los soldados.
+
+Mostrar el algoritmo que está utilizando para movilizarse.
+
+Mostrar el estado de los soldados al llegar al objetivo con la leyenda “Soldados reunidos”.
+
+Mostrar el estado de los enemigos al divisar enemigos con la leyenda “Enemigo se aproxima”.
+
+14. Como programador quiero utilizar un joystick para jugar.
+
+_Tareas:_
+
+Programar el hardware para utilizarlo en el juego.
+
+Mover y seleccionar con el cursor utilizando el joystick.
+
+### Asignación de tareas a cada miembro del equipo
