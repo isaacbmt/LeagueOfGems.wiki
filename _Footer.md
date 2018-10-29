@@ -24,7 +24,7 @@
 
 ---
 
-* * Clase LinkedList
+* * **Clase LinkedList**
     
 **Atributos:**
 
@@ -47,7 +47,7 @@
 
 ---
 
-* * Clase AlgoritmoGen
+* * **Clase AlgoritmoGen**
 
 **Atributos**
 
