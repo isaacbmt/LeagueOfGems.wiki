@@ -11,4 +11,5 @@ Una de las soluciones es el algoritmo de dijkstra este algoritmo es un algoritmo
 
 4. _Algoritmo PATHFINDING:_ su principal objetivo es encontrar el mejor camino posible de un punto inicial a un punto final. Se utilizó este algoritmo en la pantalla 5 (final) para brindarle movimiento a los soldados del jugador. Es el algoritmo más óptimo de los mencionados anteriormente.
 
-5. _Algoritmos Genético:_ 
+5. _Algoritmos Genético:_ Es un algoritmo que tiene como objetivo mejorar paulatinamente las criaturas (enemigos). Por cada oleada de enemigos (defensores) se eligen los mejores prototipos para posteriormente generar oleadas de individuos con mejores características. Este tipo de algoritmos se basan en el principio de selección natural de Darwin para elegir los mejores especímenes y utilizarlos para crear la siguiente generación con mejores individuos.
+
