@@ -15,4 +15,3 @@ Gabriel Brenes Vega - 2015127420
 
 ### Grupo:
 2
-### Entrega:
