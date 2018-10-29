@@ -209,3 +209,18 @@ Programar el hardware para utilizarlo en el juego.
 Mover y seleccionar con el cursor utilizando el joystick.
 #
 ## Asignación de tareas a cada miembro del equipo
+
+_Carlos Leahy:_
+Investigará sobre los algoritmos de pathfinding llamados A* y Prim, y desarrollará una solución de estos algoritmos para implementarlos en el videojuego a realizar. 
+
+_Isaac Benavides:_
+Implementará la interfaz gráfica y se encargará del diseño de los personajes y del mapa, así como de desarrollar las animaciones de los movimientos y definir los ataques que serán capaces de realizar los personajes.
+
+_Luis Mora:_
+Se encargará de desarrollar los algoritmos de pathfinding Dijkstra y Kruskal, así como de adaptarlos al videojuego para la visualización del seguimiento de la ruta óptima.
+
+_Sebastián Alba:_
+Junto con Isaac desarrollará la interfaz gráfica, además se encargará de realizar un control remoto que permitirá controlar las acciones de los soldados haciendo el juego más interactivo.
+
+_Gabriel Brenes:_
+Se encargará tanto de desarrollar los algoritmos genéticos con los que se planea lograr que los enemigos mejoren sus diferentes características, así como de definir los rasgos que estos podrán mejorar con la finalidad de dar origen a una nueva cepa de enemigos con mayor fuerza.
